@@ -1,0 +1,35 @@
+# ── Fest Details ──────────────────────────────────────────────
+fest_name: "Rendezvous 2025"
+fest_description: "IIT Delhi annual cultural fest, 50,000+ attendees,
+  18-25 age group, Delhi NCR"
+
+# ── Industries to target ──────────────────────────────────────
+industries:
+  - fmcg
+  - edtech
+  - ai_tech
+  - hospitality
+  - fintech
+  - automobile
+  - fashion
+
+# ── Seniority levels to target ────────────────────────────────
+# Accepted values: founder, partner, vice_president, director,
+#                  manager, c_suite, entry, senior, training
+target_seniority:
+  - founder
+  - partner
+  - vice_president
+  - director
+
+# ── Run limits (set to null to remove limit) ──────────────────
+max_industries: 2
+max_companies_per_industry: 5
+max_contacts_per_company: 2
+
+# ── API credentials ───────────────────────────────────────────
+groq_api_key: "YOUR_GROQ_API_KEY"
+contactout_api_key: "YOUR_CONTACTOUT_API_KEY"
+
+# ── Output ────────────────────────────────────────────────────
+output_path: "output/contacts.xlsx"
